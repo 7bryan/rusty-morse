@@ -6,5 +6,5 @@ build to learn rust
 ## Usage
 
 ```bash
-cargo run
+cargo run -- <morse_code>
 ```
